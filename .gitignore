@@ -1,0 +1,174 @@
+# ==============================================================================
+# WorkPal — Standalone Desktop Pet Client (bundling DeepSeek Harness / dsh)
+# ==============================================================================
+
+# --- OS & System ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Editors & IDEs ---
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.swp
+*.swo
+*~
+*.sublime-workspace
+
+# --- Node.js / TypeScript / Frontend ---
+node_modules/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/install-state.gz
+.pnp.*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+.eslintcache
+.stylelintcache
+.vite/
+.turbo/
+.parcel-cache/
+.cache/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# --- Desktop Client Build & Packaging (Electron / Tauri / Bundle) ---
+dist/
+dist-electron/
+dist-ssr/
+build/
+out/
+release/
+artifacts/
+*.dmg
+*.dmg.blockmap
+*.pkg
+*.exe
+*.msi
+*.msix
+*.appx
+*.AppImage
+*.deb
+*.rpm
+*.snap
+*.flatpak
+*.nupkg
+*.blockmap
+latest.yml
+latest-mac.yml
+latest-linux.yml
+
+# --- Bundled DeepSeek Harness (dsh) Runtime & Staging ---
+# Downloaded/built dsh runtime payloads bundled into the desktop client
+vendor/dsh/
+vendor/deepseek-harness/
+runtime/
+sidecar/
+resources/dsh/
+resources/bin/
+src-tauri/binaries/
+src-tauri/resources/dsh/
+.dsh/
+.workpal/
+
+# --- macOS Native Helper (Swift / Xcode) ---
+.build/
+.swiftpm/
+DerivedData/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.app/
+*.dSYM/
+*.dSYM
+*.hmap
+*.ipa
+*.xccheckout
+*.moved-aside
+
+# --- Windows Native Helper & Tauri (Rust / Cargo) ---
+target/
+src-tauri/target/
+src-tauri/gen/schemas/
+**/*.rs.bk
+*.pdb
+# Note: keep Cargo.lock committed for desktop client reproducible builds
+
+# --- Local AI Models & Caches (Whisper / Embeddings / Local Weights) ---
+models/*.bin
+models/*.gguf
+models/*.ggml
+models/*.onnx
+models/*.pt
+models/*.safetensors
+*.mlmodelc/
+
+# --- Local Runtime Data, Databases, IPC & Logs ---
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.sock
+*.pid
+*.log
+logs/
+tmp/
+temp/
+
+# --- Secrets, Environment & Code Signing ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.certSigningRequest
+*.mobileprovision
+*.provisionprofile
+signing/
+certs/
+
+# --- Python (tooling/scripts, if any) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- OpenSpec ---
+openspec/
+.openspec/
+.agent/skills/openspec-*/
+.agent/workflows/opsx-*.md
+.cursor/skills/openspec-*/
+.cursor/commands/opsx-*.md
+.claude/skills/openspec-*/
+.claude/commands/opsx/
+.claude/commands/opsx-*.md
+.codex/skills/openspec-*/
+.windsurf/workflows/opsx-*.md
+.github/prompts/opsx-*.prompt.md
+
+# --- Local Docs ---
+docs/
+
